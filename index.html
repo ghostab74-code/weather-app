@@ -30,7 +30,6 @@
             <circle cx="12" cy="9.5" r="2.5" />
           </svg>
 
-          <!-- City selector -->
           <div class="city-switch" id="citySelector" data-active="0">
             <button
               class="city-switch__option"
@@ -66,6 +65,19 @@
           <div class="current__range">
             <span id="currentMax"></span>
             <span id="currentMin"></span>
+          </div>
+
+          <!-- Humidity and Wind -->
+          <div class="current__details">
+            <div class="current__detail">
+              <span class="current__detail-label">رطوبت</span>
+              <strong id="currentHumidity">--%</strong>
+            </div>
+
+            <div class="current__detail">
+              <span class="current__detail-label">سرعت باد</span>
+              <strong id="currentWind">-- km/h</strong>
+            </div>
           </div>
         </div>
 
